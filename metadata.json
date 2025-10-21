@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Copy of Islamic Knowledge Explorer",
+  "description": "An AI-powered web application to explore Islamic knowledge. Get daily inspiration from the Quran and Hadith, ask questions to an AI scholar, view prayer times, and browse the 99 names of Allah.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
